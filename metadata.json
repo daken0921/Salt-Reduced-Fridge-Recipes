@@ -1,0 +1,5 @@
+{
+  "name": "減塩冷蔵庫レシピ (Salt-Reduced Fridge Recipes)",
+  "description": "冷蔵庫の食材から、AIが減塩で美味しいレシピを提案します。旬の食材や人気食材も簡単に選べます。",
+  "requestFramePermissions": []
+}
